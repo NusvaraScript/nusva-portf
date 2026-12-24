@@ -9,15 +9,19 @@ export default defineConfig({
             input: ['resources/css/app.css', 'resources/js/app.js'],
             refresh: true,
             fonts: [
-                bunny('Instrument Sans', {
-                    weights: [400, 500, 600],
+                bunny('Inter', {
+                    weights: [400, 500, 600, 700],
+                    optimizedFallbacks: false,
                 }),
             ],
         }),
         tailwindcss(),
     ],
     server: {
+        host: '127.0.0.1',
         watch: {
+            usePolling: true,
+            interval: 500,
             ignored: ['**/storage/framework/views/**'],
         },
     },
