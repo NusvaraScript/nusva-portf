@@ -25,15 +25,15 @@
                 <div>
                     <h1 class="font-bold text-lg">Personal</h1>
                     <div class="mt-2 flex flex-col">
-                        <a href="" class="text-blue-400">[home]</a>
-                        <a href="" class="text-blue-400">[about]</a>
-                        <a href="" class="text-blue-400">[blog]</a>
+                        <a href="{{  route('about')  }}" class="text-blue-400">[ about me ]</a>
+                        <a href="{{  route('blog')  }}" class="text-blue-400">[ blog ]</a>
+                        <a href="{{  route('projects')  }}" class="text-blue-400">[ projects ]</a>
                     </div>
                 </div>
                 <div>
                     <h1 class="font-bold text-lg">Explore</h1>
                     <div class="mt-2 space-y-2">
-                        <a href="" class="text-blue-400">[projects]</a>
+                        <a href="{{  route('home')  }}" class="text-blue-400">[ home ]</a>
                     </div>
                 </div>
             </div>
