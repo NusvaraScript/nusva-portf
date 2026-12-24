@@ -1,6 +1,6 @@
 <footer class="bg-ink text-white border-t-2 border-graphite">
-    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-2 items-center justify-center py-4 sm:py-6 lg:py-8">
+    <div class="container mx-auto px-6 sm:px-8 lg:px-10">
+        <div class="grid grid-cols-1 gap-6 md:gap-1 md:grid-cols-2 items-center justify-center py-4 sm:py-6 lg:py-8">
             {{-- Left --}}
             <div>
                 <h2 class="inline-flex bg-white px-2 py-1 text-xl/6 font-bold text-black">nsvr.</h2>

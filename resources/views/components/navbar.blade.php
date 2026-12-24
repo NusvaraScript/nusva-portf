@@ -1,5 +1,5 @@
 <header id="navbar" class="bg-ink text-white sticky top-0 z-50 py-4 transition-all duration-300">
-    <nav class="container mx-auto px-8 sm:px-10 lg:px-12">
+    <nav class="container mx-auto px-6 sm:px-8 lg:px-10">
         <div class="flex justify-between items-center">
             <div class="flex items-center">
                 <a id="navbar-logo" href="{{ route('home') }}" class="inline-flex bg-white px-2 py-1 text-2xl font-bold text-black transition-all duration-300">nusvaa</a>
