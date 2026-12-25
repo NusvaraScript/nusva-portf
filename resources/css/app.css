@@ -4,6 +4,18 @@
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
 @source '../../storage/framework/views/*.php';
 
+@keyframes marquee {
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .animate-marquee {
+        animation: none;
+    }
+}
+
 body {
     background-color: var(--color-ink);
     background-image:
@@ -13,6 +25,7 @@ body {
 }
 
 @theme {
+    --animate-marquee: marquee 30s linear infinite;
     --font-sans: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
     --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, monospace;
     --font-bricolage-grotesque: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
