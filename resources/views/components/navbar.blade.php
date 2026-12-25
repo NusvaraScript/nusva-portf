@@ -1,4 +1,4 @@
-<header id="navbar" class="bg-ink text-white sticky top-0 z-50 py-4 transition-all duration-300">
+<header id="navbar" class="sticky top-0 z-50 border-b border-white/10 bg-ink/70 py-4 text-white shadow-lg backdrop-blur-md transition-all duration-300">
     <nav class="container mx-auto px-6 sm:px-8 lg:px-10">
         <div class="flex justify-between items-center">
             <div class="flex items-center">
@@ -9,6 +9,8 @@
                 <a href="{{ route('about') }}" class="hover:text-paper">about</a>
                 <a href="{{ route('projects') }}" class="hover:text-paper">projects</a>
                 <a href="{{ route('blog') }}" class="hover:text-paper">blog</a>
+                <a href="{{ route('guestbook') }}" class="hover:text-paper">guestbook</a>
+                <a href="{{ route('contact') }}" class="hover:text-paper">contact</a>
             </div>
         </div>
     </nav>

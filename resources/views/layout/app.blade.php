@@ -27,7 +27,11 @@
     <meta name="twitter:image" content="#">
 
     {{-- Stuff --}}
-    @vite(['resources/css/app.css', 'resources/js/app.js'])
+    @if (config('app.tailwind_cdn'))
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    @else
+        @vite(['resources/css/app.css', 'resources/js/app.js'])
+    @endif
 </head>
 
 <body class="bg-ink text-white">

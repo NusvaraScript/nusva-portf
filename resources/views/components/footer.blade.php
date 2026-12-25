@@ -1,4 +1,4 @@
-<footer class="bg-ink text-white border-t-2 border-graphite">
+<footer class="border-t border-graphite/70 bg-ink/70 text-white backdrop-blur-md">
     <div class="container mx-auto px-6 sm:px-8 lg:px-10">
         <div class="grid grid-cols-1 gap-6 md:gap-1 md:grid-cols-2 items-center justify-center py-4 sm:py-6 lg:py-8">
             {{-- Left --}}
@@ -25,15 +25,15 @@
                 <div>
                     <h1 class="font-bold text-lg">Personal</h1>
                     <div class="mt-2 flex flex-col">
-                        <a href="{{  route('about')  }}" class="text-blue-400">[ about me ]</a>
-                        <a href="{{  route('blog')  }}" class="text-blue-400">[ blog ]</a>
-                        <a href="{{  route('projects')  }}" class="text-blue-400">[ projects ]</a>
+                        <a href="{{  route('about')  }}" class="text-blue-400 hover:underline hover:undeline-offset-4">[ about mee ]</a>
+                        <a href="{{  route('blog')  }}" class="text-blue-400 hover:underline hover:undeline-offset-4">[ blog ]</a>
+                        <a href="{{  route('projects')  }}" class="text-blue-400 hover:underline hover:undeline-offset-4">[ projects ]</a>
                     </div>
                 </div>
                 <div>
                     <h1 class="font-bold text-lg">Explore</h1>
                     <div class="mt-2 space-y-2">
-                        <a href="{{  route('home')  }}" class="text-blue-400">[ home ]</a>
+                        <a href="{{  route('home')  }}" class="text-blue-400 hover:underline hover:undeline-offset-4">[ home ]</a>
                     </div>
                 </div>
             </div>
