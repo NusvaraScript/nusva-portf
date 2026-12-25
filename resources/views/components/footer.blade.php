@@ -32,10 +32,18 @@
                 </div>
                 <div>
                     <h1 class="font-bold text-lg">Explore</h1>
-                    <div class="mt-2 space-y-2">
+                    <div class="mt-2 flex flex-col">
                         <a href="{{  route('home')  }}" class="text-blue-400 hover:underline hover:undeline-offset-4">[ home ]</a>
+                        <a href="{{  route('guestbook')  }}" class="text-blue-400 hover:underline hover:undeline-offset-4">[ guestbook ]</a>
+                        <a href="{{  route('contact')  }}" class="text-blue-400 hover:underline hover:undeline-offset-4">[ contact ]</a>
                     </div>
                 </div>
+            </div>
+            {{-- Bottom --}}
+            <div class="mt-8 border-t border-gray-600 py-6 text-center md:col-span-2">
+                <p class="text-gray-400">
+                    &copy; {{ date('Y') }} Nusvaa. All rights reserved.
+                </p>
             </div>
         </div>
     </div>
