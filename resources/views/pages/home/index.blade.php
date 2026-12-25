@@ -49,11 +49,11 @@
             <div class="pb-8">
                 <div class="relative mt-8 overflow-hidden border-y border-graphite py-4" aria-label="Areas of expertise">
                     <div class="flex w-max animate-marquee hover:[animation-play-state:paused]" role="list">
-                        @foreach (['Frontend Development', 'Backend Development', 'Machine Learning', 'Data Science', 'Cybersecurity'] as $skill)
+                        @foreach (['Frontend Development', 'Backend Development', 'Machine Learning', 'Data Science', 'Cybersecurity', 'Database Management'] as $skill)
                             <span class="mx-4 shrink-0 text-xl font-medium sm:text-2xl" role="listitem">{{ $skill }}</span>
                             <span class="shrink-0 text-xl text-crimson sm:text-2xl" aria-hidden="true">✳</span>
                         @endforeach
-                        @foreach (['Frontend Development', 'Backend Development', 'Machine Learning', 'Data Science', 'Cybersecurity'] as $skill)
+                        @foreach (['Frontend Development', 'Backend Development', 'Machine Learning', 'Data Science', 'Cybersecurity', 'Database Management'] as $skill)
                             <span class="mx-4 shrink-0 text-xl font-medium sm:text-2xl" role="listitem">{{ $skill }}</span>
                             <span class="shrink-0 text-xl text-crimson sm:text-2xl" aria-hidden="true">✳</span>
                         @endforeach
