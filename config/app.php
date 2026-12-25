@@ -41,6 +41,8 @@ return [
 
     'debug' => (bool) env('APP_DEBUG', false),
 
+    'tailwind_cdn' => (bool) env('TAILWIND_CDN', false),
+
     /*
     |--------------------------------------------------------------------------
     | Application URL

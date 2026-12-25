@@ -4,6 +4,14 @@
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
 @source '../../storage/framework/views/*.php';
 
+body {
+    background-color: var(--color-ink);
+    background-image:
+        linear-gradient(to bottom, color-mix(in srgb, var(--color-paper) 8%, transparent), transparent 16%),
+        linear-gradient(to top, color-mix(in srgb, var(--color-graphite) 16%, transparent), transparent 18%);
+    background-attachment: fixed;
+}
+
 @theme {
     --font-sans: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
     --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, monospace;
