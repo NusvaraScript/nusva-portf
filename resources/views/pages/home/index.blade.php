@@ -1,15 +1,17 @@
 @extends('layout.app')
 
 @section('content')
-    <section class="container mx-auto py-16 px-6 sm:px-8 lg:px-10">
-        <div class="grid grid-cols-1 gap-8 md:grid-cols-2 md:items-center">
-            <div class="">
-                <h1 class="text-4xl">hello there, I'm <span class="inline-flex bg-white px-1 py-1/2 font-bold text-black">Nusvaa</span>!</h1>
-                <p class="mt-2 text-lg text-paper/75">I'm a self-taught developer who enjoys creating beautiful, functional
+    <section class="container h-[80vh] mx-auto py-16 px-6 sm:px-8 lg:px-10">
+        <div class="relative flex h-full w-full flex-col justify-between gap-12 md:flex-row md:items-center">
+            <div class="self-start z-10 max-w-xl md:pr-8">
+                <h1 class="text-5xl">hello there, I'm <span
+                        class="inline-flex bg-white px-1 py-1/2 font-bold text-black">Nusvaa</span>!</h1>
+                <p class="mt-2 text-lg text-paper/75">I'm a self-taught developer who enjoys creating beautiful,
+                    functional
                     applications.</p>
             </div>
-            <div>
-
+            <div class="z-10 max-w-sm md:self-end md:text-right">
+                <p class="text-lg text-paper/75">"I don’t know how to do it yet, so I’ll just say yes and figure it out before the deadline."</p>
             </div>
         </div>
     </section>
@@ -24,7 +26,8 @@
                             class="aspect-square w-full max-w-64 border border-graphite object-cover">
                     </div>
                     <div class="flex min-w-0 flex-1 flex-col justify-center">
-                        <h2 class="text-3xl">about <span class="inline-flex bg-white px-1 py-1/2 font-bold text-black">me</span></h2>
+                        <h2 class="text-3xl">about <span
+                                class="inline-flex bg-white px-1 py-1/2 font-bold text-black">me</span></h2>
                         <p class="mt-2 text-lg text-paper/75">
                             Hey there! I'm <strong class="font-semibold text-white">Nusvaa</strong>, also known as
                             <strong class="font-semibold text-white">Nusvara</strong>. My real name is
@@ -50,11 +53,15 @@
                 <div class="relative mt-8 overflow-hidden border-y border-graphite py-4" aria-label="Areas of expertise">
                     <div class="flex w-max animate-marquee hover:[animation-play-state:paused]" role="list">
                         @foreach (['Frontend Development', 'Backend Development', 'Machine Learning', 'Data Science', 'Cybersecurity', 'Database Management'] as $skill)
-                            <span class="mx-4 px-1.5 py-0.5 shrink-0 text-xl font-bold sm:text-2xl hover:bg-paper hover:text-black" role="listitem">{{ $skill }}</span>
+                            <span
+                                class="mx-4 px-1.5 py-0.5 shrink-0 text-xl font-bold sm:text-2xl hover:bg-paper hover:text-black"
+                                role="listitem">{{ $skill }}</span>
                             <span class="shrink-0 text-xl text-crimson sm:text-2xl" aria-hidden="true">✳</span>
                         @endforeach
                         @foreach (['Frontend Development', 'Backend Development', 'Machine Learning', 'Data Science', 'Cybersecurity', 'Database Management'] as $skill)
-                            <span class="mx-4 px-1.5 py-0.5 shrink-0 text-xl font-bold sm:text-2xl hover:bg-paper hover:text-black" role="listitem">{{ $skill }}</span>
+                            <span
+                                class="mx-4 px-1.5 py-0.5 shrink-0 text-xl font-bold sm:text-2xl hover:bg-paper hover:text-black"
+                                role="listitem">{{ $skill }}</span>
                             <span class="shrink-0 text-xl text-crimson sm:text-2xl" aria-hidden="true">✳</span>
                         @endforeach
                     </div>
@@ -69,8 +76,10 @@
             {{-- This is another subsection --}}
             <div>
                 <div class="px-4 sm:px-6 lg:px-8">
-                    <h2 class="text-3xl">ask <span class="inline-flex bg-white px-1 py-1/2 font-bold text-black">me</span> anything</h2>
-                    <p class="mt-2 text-lg text-paper/75">Curious about my work, interests, or how I got started? Start with a question below.</p>
+                    <h2 class="text-3xl">ask <span class="inline-flex bg-white px-1 py-1/2 font-bold text-black">me</span>
+                        anything</h2>
+                    <p class="mt-2 text-lg text-paper/75">Curious about my work, interests, or how I got started? Start with
+                        a question below.</p>
                     <p class="mt-2 text-sm text-paper/25">Still working on the ai chat feature.</p>
                 </div>
                 <div class="mt-8 border-t border-graphite">
@@ -80,21 +89,33 @@
                             <div data-chat-messages class="flex-1 space-y-5 overflow-y-auto p-4 sm:p-6" aria-live="polite">
                                 <div class="flex items-start gap-3">
                                     <span class="mt-0.5 font-mono text-crimson">&gt;</span>
-                                    <p class="max-w-2xl text-base leading-relaxed text-paper/90 sm:text-lg">Hi! I'm Nusvaa's portfolio assistant. Ask me about his work, interests, or tech stack.</p>
+                                    <p class="max-w-2xl text-base leading-relaxed text-paper/90 sm:text-lg">Hi! I'm Nusvaa's
+                                        portfolio assistant. Ask me about his work, interests, or tech stack.</p>
                                 </div>
                             </div>
 
                             <div class="border-t border-graphite p-3 sm:p-4">
                                 <div class="mb-3 flex gap-2 overflow-x-auto pb-1" aria-label="Suggested questions">
-                                    <button type="button" data-question="What do you do?" class="shrink-0 border border-graphite px-3 py-2 text-sm text-paper/80 transition-colors hover:border-paper/60 hover:bg-white/5 hover:text-white">what do you do?</button>
-                                    <button type="button" data-question="What technologies do you use?" class="shrink-0 border border-graphite px-3 py-2 text-sm text-paper/80 transition-colors hover:border-paper/60 hover:bg-white/5 hover:text-white">your tech stack</button>
-                                    <button type="button" data-question="What do you enjoy outside of tech?" class="shrink-0 border border-graphite px-3 py-2 text-sm text-paper/80 transition-colors hover:border-paper/60 hover:bg-white/5 hover:text-white">outside of tech</button>
+                                    <button type="button" data-question="What do you do?"
+                                        class="shrink-0 border border-graphite px-3 py-2 text-sm text-paper/80 transition-colors hover:border-paper/60 hover:bg-white/5 hover:text-white">what
+                                        do you do?</button>
+                                    <button type="button" data-question="What technologies do you use?"
+                                        class="shrink-0 border border-graphite px-3 py-2 text-sm text-paper/80 transition-colors hover:border-paper/60 hover:bg-white/5 hover:text-white">your
+                                        tech stack</button>
+                                    <button type="button" data-question="What do you enjoy outside of tech?"
+                                        class="shrink-0 border border-graphite px-3 py-2 text-sm text-paper/80 transition-colors hover:border-paper/60 hover:bg-white/5 hover:text-white">outside
+                                        of tech</button>
                                 </div>
-                                <form data-chat-form class="flex items-center border border-graphite bg-white/[0.03] focus-within:border-paper/50">
+                                <form data-chat-form
+                                    class="flex items-center border border-graphite bg-white/[0.03] focus-within:border-paper/50">
                                     <label for="ask-nusvaa-input" class="sr-only">Ask Nusvaa a question</label>
                                     <span class="pl-4 font-mono text-crimson" aria-hidden="true">&gt;</span>
-                                    <input id="ask-nusvaa-input" data-chat-input type="text" autocomplete="off" placeholder="Ask Nusvaa something..." class="min-w-0 flex-1 border-0 bg-transparent px-3 py-3 text-base text-white outline-none placeholder:text-paper/40">
-                                    <button type="submit" class="m-1.5 shrink-0 border border-graphite px-3 py-2 font-mono text-xs text-paper transition-colors hover:border-paper/60 hover:bg-paper hover:text-ink sm:px-4">send ↗</button>
+                                    <input id="ask-nusvaa-input" data-chat-input type="text" autocomplete="off"
+                                        placeholder="Ask Nusvaa something..."
+                                        class="min-w-0 flex-1 border-0 bg-transparent px-3 py-3 text-base text-white outline-none placeholder:text-paper/40">
+                                    <button type="submit"
+                                        class="m-1.5 shrink-0 border border-graphite px-3 py-2 font-mono text-xs text-paper transition-colors hover:border-paper/60 hover:bg-paper hover:text-ink sm:px-4">send
+                                        ↗</button>
                                 </form>
                             </div>
                         </div>
