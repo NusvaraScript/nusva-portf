@@ -1,7 +1,7 @@
 @extends('layout.app')
 
 @section('content')
-    <section class="container h-[80vh] mx-auto py-16 px-6 sm:px-8 lg:px-10">
+    <section class="container h-[90vh] mx-auto py-16 px-6 sm:px-8 lg:px-10">
         <div class="relative flex h-full w-full flex-col justify-between gap-12 md:flex-row md:items-center">
             <div class="self-start z-10 max-w-xl md:pr-8">
                 <h1 class="text-4xl">hello there, I'm <span
@@ -50,7 +50,7 @@
                 </div>
             </div>
             {{-- This is another subsection --}}
-            <div class="pb-8">
+            <div class="py-8">
                 <div class="relative mt-8 overflow-hidden border-y border-graphite py-4" aria-label="Areas of expertise">
                     <div class="flex w-max animate-marquee hover:[animation-play-state:paused]" role="list">
                         @foreach (['Frontend Development', 'Backend Development', 'Machine Learning', 'Data Science', 'Cybersecurity', 'Database Management'] as $skill)
@@ -75,7 +75,7 @@
                 </div>
             </div>
             {{-- This is another subsection --}}
-            <div>
+            <div class="pt-8">
                 <div class="px-4 sm:px-6 lg:px-8">
                     <h2 class="text-3xl">ask <span class="inline-flex bg-white px-1 py-1/2 font-bold text-black">me</span>
                         anything</h2>
@@ -126,10 +126,11 @@
         </div>
     </section>
 
-    <section class="container mx-auto px-6 py-16 sm:px-8 lg:px-10">
+    <section class="container mx-auto px-6 py-12 sm:px-8 lg:px-10">
         <div class="mx-auto max-w-2xl text-center">
             <h2 class="text-3xl sm:text-4xl">what i can do for <span
                     class="inline-flex bg-white px-1 py-1/2 font-bold text-black">you</span></h2>
+            <p class="mt-4 text-lg text-paper/75">I can help you build a website, web application, or machine learning
         </div>
 
         <div class="mt-8 grid gap-4 md:grid-cols-2">
