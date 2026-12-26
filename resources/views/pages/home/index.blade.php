@@ -50,11 +50,11 @@
                 <div class="relative mt-8 overflow-hidden border-y border-graphite py-4" aria-label="Areas of expertise">
                     <div class="flex w-max animate-marquee hover:[animation-play-state:paused]" role="list">
                         @foreach (['Frontend Development', 'Backend Development', 'Machine Learning', 'Data Science', 'Cybersecurity', 'Database Management'] as $skill)
-                            <span class="mx-4 shrink-0 text-xl font-medium sm:text-2xl" role="listitem">{{ $skill }}</span>
+                            <span class="mx-4 px-1.5 py-0.5 shrink-0 text-xl font-bold sm:text-2xl hover:bg-paper hover:text-black" role="listitem">{{ $skill }}</span>
                             <span class="shrink-0 text-xl text-crimson sm:text-2xl" aria-hidden="true">✳</span>
                         @endforeach
                         @foreach (['Frontend Development', 'Backend Development', 'Machine Learning', 'Data Science', 'Cybersecurity', 'Database Management'] as $skill)
-                            <span class="mx-4 shrink-0 text-xl font-medium sm:text-2xl" role="listitem">{{ $skill }}</span>
+                            <span class="mx-4 px-1.5 py-0.5 shrink-0 text-xl font-bold sm:text-2xl hover:bg-paper hover:text-black" role="listitem">{{ $skill }}</span>
                             <span class="shrink-0 text-xl text-crimson sm:text-2xl" aria-hidden="true">✳</span>
                         @endforeach
                     </div>
@@ -63,6 +63,19 @@
                     </div>
                     <div
                         class="pointer-events-none absolute inset-y-0 right-0 w-12 bg-linear-to-l from-ink to-transparent sm:w-20">
+                    </div>
+                </div>
+            </div>
+            {{-- This is another subsection --}}
+            <div class="px-4 pb-8 sm:px-6 lg:px-8">
+                <div class="text-center">
+                    <h2 class="text-3xl">ask me anything</h2>
+                    <h2 class="mt-2 text-xl">have more questions about me? go ahead and ask.</h2>
+                </div>
+                <div class="mt-4 border-1 border-graphite">
+                    <div class="h-96 w-full bg-ink p-4 text-lg text-paper">
+                        <p class="text-center">this section is under construction.</p>
+                        
                     </div>
                 </div>
             </div>
