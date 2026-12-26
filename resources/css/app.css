@@ -84,3 +84,34 @@ body {
     --color-crimson: #b20d30;
     --color-green: #32936f;
 }
+
+main > section h1 {
+    font-size: clamp(2.25rem, 5vw, 3rem);
+}
+
+main > section h2 {
+    font-size: clamp(1.5rem, 3.5vw, 2.25rem);
+}
+
+main > section h3 {
+    font-size: clamp(1.25rem, 3vw, 1.875rem);
+}
+
+main > section p,
+main > section a,
+main > section button,
+main > section input {
+    font-size: clamp(1rem, 1.8vw, 1.125rem);
+}
+
+main > section .text-sm {
+    font-size: clamp(0.875rem, 1.5vw, 1rem);
+}
+
+main > section .text-xs {
+    font-size: clamp(0.75rem, 1.2vw, 0.875rem);
+}
+
+main > section [role="listitem"] {
+    font-size: clamp(1.125rem, 2.5vw, 1.5rem);
+}
