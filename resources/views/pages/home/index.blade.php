@@ -67,15 +67,37 @@
                 </div>
             </div>
             {{-- This is another subsection --}}
-            <div class="px-4 pb-8 sm:px-6 lg:px-8">
-                <div class="text-center">
+            <div>
+                <div class="px-4 sm:px-6 lg:px-8">
                     <h2 class="text-3xl">ask me anything</h2>
-                    <h2 class="mt-2 text-xl">have more questions about me? go ahead and ask.</h2>
+                    <p class="mt-2 text-lg text-paper/75">Curious about my work, interests, or how I got started? Start with a question below.</p>
+                    <p class="mt-2 text-sm text-paper/25">Still working on the ai chat feature.</p>
                 </div>
-                <div class="mt-4 border-1 border-graphite">
-                    <div class="h-96 w-full bg-ink p-4 text-lg text-paper">
-                        <p class="text-center">this section is under construction.</p>
-                        
+                <div class="mt-8 border-t border-graphite">
+                    <div data-ask-nusvaa class="overflow-hidden bg-ink">
+
+                        <div class="flex h-80 flex-col">
+                            <div data-chat-messages class="flex-1 space-y-5 overflow-y-auto p-4 sm:p-6" aria-live="polite">
+                                <div class="flex items-start gap-3">
+                                    <span class="mt-0.5 font-mono text-crimson">&gt;</span>
+                                    <p class="max-w-2xl text-base leading-relaxed text-paper/90 sm:text-lg">Hi! I'm Nusvaa's portfolio assistant. Ask me about his work, interests, or tech stack.</p>
+                                </div>
+                            </div>
+
+                            <div class="border-t border-graphite p-3 sm:p-4">
+                                <div class="mb-3 flex gap-2 overflow-x-auto pb-1" aria-label="Suggested questions">
+                                    <button type="button" data-question="What do you do?" class="shrink-0 border border-graphite px-3 py-2 text-sm text-paper/80 transition-colors hover:border-paper/60 hover:bg-white/5 hover:text-white">what do you do?</button>
+                                    <button type="button" data-question="What technologies do you use?" class="shrink-0 border border-graphite px-3 py-2 text-sm text-paper/80 transition-colors hover:border-paper/60 hover:bg-white/5 hover:text-white">your tech stack</button>
+                                    <button type="button" data-question="What do you enjoy outside of tech?" class="shrink-0 border border-graphite px-3 py-2 text-sm text-paper/80 transition-colors hover:border-paper/60 hover:bg-white/5 hover:text-white">outside of tech</button>
+                                </div>
+                                <form data-chat-form class="flex items-center border border-graphite bg-white/[0.03] focus-within:border-paper/50">
+                                    <label for="ask-nusvaa-input" class="sr-only">Ask Nusvaa a question</label>
+                                    <span class="pl-4 font-mono text-crimson" aria-hidden="true">&gt;</span>
+                                    <input id="ask-nusvaa-input" data-chat-input type="text" autocomplete="off" placeholder="Ask Nusvaa something..." class="min-w-0 flex-1 border-0 bg-transparent px-3 py-3 text-base text-white outline-none placeholder:text-paper/40">
+                                    <button type="submit" class="m-1.5 shrink-0 border border-graphite px-3 py-2 font-mono text-xs text-paper transition-colors hover:border-paper/60 hover:bg-paper hover:text-ink sm:px-4">send ↗</button>
+                                </form>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
