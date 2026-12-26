@@ -2,7 +2,7 @@
     <nav class="container mx-auto px-6 sm:px-8 lg:px-10">
         <div class="flex justify-between items-center">
             <div class="flex items-center">
-                <a id="navbar-logo" href="{{ route('home') }}" class="inline-flex bg-white px-2 py-1 text-2xl font-bold text-black transition-all duration-300">nusvaa</a>
+                <a id="navbar-logo" href="{{ route('home') }}" class="font-semibold transition-all duration-300">nusvaa</a>
             </div>
             <div class="hidden md:flex space-x-4">
                 <a href="{{ route('home') }}" class="hover:text-paper">home</a>

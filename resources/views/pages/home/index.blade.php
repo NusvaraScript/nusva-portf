@@ -4,8 +4,8 @@
     <section class="container mx-auto py-16 px-6 sm:px-8 lg:px-10">
         <div class="grid grid-cols-1 gap-8 md:grid-cols-2 md:items-center">
             <div class="">
-                <h1 class="text-4xl">hello there, I'm Nusvaaa!</h1>
-                <p class="mt-2 text-lg text-paper">I'm a self-taught developer who enjoys creating beautiful, functional
+                <h1 class="text-4xl">hello there, I'm <span class="inline-flex bg-white px-1 py-1/2 font-bold text-black">Nusvaa</span>!</h1>
+                <p class="mt-2 text-lg text-paper/75">I'm a self-taught developer who enjoys creating beautiful, functional
                     applications.</p>
             </div>
             <div>
@@ -15,26 +15,91 @@
     </section>
 
     <section class="container mx-auto py-5 px-6 sm:px-8 lg:px-10">
-        <div class="border-1 border-graphite py-8 px-4 sm:px-6 lg:px-8 grid grid-cols-1 gap-6 md:gap-8 md:grid-cols-3">
-            <div class="flex items-center justify-center">
-                <img src="{{ asset('images/pfp.jpg') }}" alt="Profile photo of Nusvaa"
-                    class="aspect-square w-full max-w-64 border border-graphite object-cover">
+        <div class="border-1 border-graphite ">
+            {{-- This is another subsection --}}
+            <div class="px-4 pt-8 sm:px-6 lg:px-8">
+                <div class="flex flex-col gap-6 md:flex-row md:items-stretch md:gap-8">
+                    <div class="flex w-full items-center justify-center md:w-1/3 md:shrink-0 md:justify-start">
+                        <img src="{{ asset('images/pfp.jpg') }}" alt="Profile photo of Nusvaa"
+                            class="aspect-square w-full max-w-64 border border-graphite object-cover">
+                    </div>
+                    <div class="flex min-w-0 flex-1 flex-col justify-center">
+                        <h2 class="text-3xl">about <span class="inline-flex bg-white px-1 py-1/2 font-bold text-black">me</span></h2>
+                        <p class="mt-2 text-lg text-paper/75">
+                            Hey there! I'm <strong class="font-semibold text-white">Nusvaa</strong>, also known as
+                            <strong class="font-semibold text-white">Nusvara</strong>. My real name is
+                            <strong class="font-semibold text-white">Yusuf</strong>, and I'm a
+                            <span
+                                class="rounded bg-white/10 px-1.5 py-0.5 font-semibold text-white">{{ \Illuminate\Support\Carbon::parse('2008-11-01')->age }}-year-old</span>
+                            high school student and developer from <strong
+                                class="font-semibold text-white">Indonesia</strong>.
+                            I'm currently interested in web development and machine learning.
+                        </p>
+                        <p class="mt-4 text-lg text-paper/75">
+                            I am a full-stack developer. But i focus primarily on back-end development. Outside of tech, I
+                            enjoy
+                            playing chess, taking photos, and occasionally sketching.
+                        </p>
+                        <a href="{{ route('about') }}" class="mt-4 text-blue-400 hover:underline hover:underline-offset-4">[
+                            /about ]</a>
+                    </div>
+                </div>
             </div>
-            <div class="col-span-2 py-15">
-                <h2 class="text-3xl">about me</h2>
-                <p class="mt-2 text-lg text-paper">
-                    Hey there! I'm <strong class="font-semibold text-white">Nusvaa</strong>, also known as
-                    <strong class="font-semibold text-white">Nusvara</strong>. My real name is
-                    <strong class="font-semibold text-white">Yusuf</strong>, and I'm a
-                    <span
-                        class="rounded bg-white/10 px-1.5 py-0.5 font-semibold text-white">{{ \Illuminate\Support\Carbon::parse('2008-11-01')->age }}-year-old</span>
-                    high school student and developer from <strong class="font-semibold text-white">Indonesia</strong>.
-                    I'm currently interested in web development and machine learning.
-                </p>
-                <p class="mt-4 text-lg text-paper">
-                    I am a full-stack developer. But i focus primarily on back-end development. Outside of tech, I enjoy
-                    playing chess, taking photos, and occasionally sketching.
-                </p>
+            {{-- This is another subsection --}}
+            <div class="pb-8">
+                <div class="relative mt-8 overflow-hidden border-y border-graphite py-4" aria-label="Areas of expertise">
+                    <div class="flex w-max animate-marquee hover:[animation-play-state:paused]" role="list">
+                        @foreach (['Frontend Development', 'Backend Development', 'Machine Learning', 'Data Science', 'Cybersecurity', 'Database Management'] as $skill)
+                            <span class="mx-4 px-1.5 py-0.5 shrink-0 text-xl font-bold sm:text-2xl hover:bg-paper hover:text-black" role="listitem">{{ $skill }}</span>
+                            <span class="shrink-0 text-xl text-crimson sm:text-2xl" aria-hidden="true">✳</span>
+                        @endforeach
+                        @foreach (['Frontend Development', 'Backend Development', 'Machine Learning', 'Data Science', 'Cybersecurity', 'Database Management'] as $skill)
+                            <span class="mx-4 px-1.5 py-0.5 shrink-0 text-xl font-bold sm:text-2xl hover:bg-paper hover:text-black" role="listitem">{{ $skill }}</span>
+                            <span class="shrink-0 text-xl text-crimson sm:text-2xl" aria-hidden="true">✳</span>
+                        @endforeach
+                    </div>
+                    <div
+                        class="pointer-events-none absolute inset-y-0 left-0 w-12 bg-linear-to-r from-ink to-transparent sm:w-20">
+                    </div>
+                    <div
+                        class="pointer-events-none absolute inset-y-0 right-0 w-12 bg-linear-to-l from-ink to-transparent sm:w-20">
+                    </div>
+                </div>
+            </div>
+            {{-- This is another subsection --}}
+            <div>
+                <div class="px-4 sm:px-6 lg:px-8">
+                    <h2 class="text-3xl">ask <span class="inline-flex bg-white px-1 py-1/2 font-bold text-black">me</span> anything</h2>
+                    <p class="mt-2 text-lg text-paper/75">Curious about my work, interests, or how I got started? Start with a question below.</p>
+                    <p class="mt-2 text-sm text-paper/25">Still working on the ai chat feature.</p>
+                </div>
+                <div class="mt-8 border-t border-graphite">
+                    <div data-ask-nusvaa class="overflow-hidden bg-ink">
+
+                        <div class="flex h-80 flex-col">
+                            <div data-chat-messages class="flex-1 space-y-5 overflow-y-auto p-4 sm:p-6" aria-live="polite">
+                                <div class="flex items-start gap-3">
+                                    <span class="mt-0.5 font-mono text-crimson">&gt;</span>
+                                    <p class="max-w-2xl text-base leading-relaxed text-paper/90 sm:text-lg">Hi! I'm Nusvaa's portfolio assistant. Ask me about his work, interests, or tech stack.</p>
+                                </div>
+                            </div>
+
+                            <div class="border-t border-graphite p-3 sm:p-4">
+                                <div class="mb-3 flex gap-2 overflow-x-auto pb-1" aria-label="Suggested questions">
+                                    <button type="button" data-question="What do you do?" class="shrink-0 border border-graphite px-3 py-2 text-sm text-paper/80 transition-colors hover:border-paper/60 hover:bg-white/5 hover:text-white">what do you do?</button>
+                                    <button type="button" data-question="What technologies do you use?" class="shrink-0 border border-graphite px-3 py-2 text-sm text-paper/80 transition-colors hover:border-paper/60 hover:bg-white/5 hover:text-white">your tech stack</button>
+                                    <button type="button" data-question="What do you enjoy outside of tech?" class="shrink-0 border border-graphite px-3 py-2 text-sm text-paper/80 transition-colors hover:border-paper/60 hover:bg-white/5 hover:text-white">outside of tech</button>
+                                </div>
+                                <form data-chat-form class="flex items-center border border-graphite bg-white/[0.03] focus-within:border-paper/50">
+                                    <label for="ask-nusvaa-input" class="sr-only">Ask Nusvaa a question</label>
+                                    <span class="pl-4 font-mono text-crimson" aria-hidden="true">&gt;</span>
+                                    <input id="ask-nusvaa-input" data-chat-input type="text" autocomplete="off" placeholder="Ask Nusvaa something..." class="min-w-0 flex-1 border-0 bg-transparent px-3 py-3 text-base text-white outline-none placeholder:text-paper/40">
+                                    <button type="submit" class="m-1.5 shrink-0 border border-graphite px-3 py-2 font-mono text-xs text-paper transition-colors hover:border-paper/60 hover:bg-paper hover:text-ink sm:px-4">send ↗</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
