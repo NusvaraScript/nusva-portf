@@ -4,7 +4,7 @@
     <section class="container mx-auto py-16 px-6 sm:px-8 lg:px-10">
         <div class="grid grid-cols-1 gap-8 md:grid-cols-2 md:items-center">
             <div class="">
-                <h1 class="text-4xl">hello there, I'm Nusvaaa!</h1>
+                <h1 class="text-4xl">hello there, I'm <span class="inline-flex bg-white px-1 py-1/2 font-bold text-black">Nusvaa</span>!</h1>
                 <p class="mt-2 text-lg text-paper/75">I'm a self-taught developer who enjoys creating beautiful, functional
                     applications.</p>
             </div>
@@ -24,7 +24,7 @@
                             class="aspect-square w-full max-w-64 border border-graphite object-cover">
                     </div>
                     <div class="flex min-w-0 flex-1 flex-col justify-center">
-                        <h2 class="text-3xl">about me</h2>
+                        <h2 class="text-3xl">about <span class="inline-flex bg-white px-1 py-1/2 font-bold text-black">me</span></h2>
                         <p class="mt-2 text-lg text-paper/75">
                             Hey there! I'm <strong class="font-semibold text-white">Nusvaa</strong>, also known as
                             <strong class="font-semibold text-white">Nusvara</strong>. My real name is
@@ -69,7 +69,7 @@
             {{-- This is another subsection --}}
             <div>
                 <div class="px-4 sm:px-6 lg:px-8">
-                    <h2 class="text-3xl">ask me anything</h2>
+                    <h2 class="text-3xl">ask <span class="inline-flex bg-white px-1 py-1/2 font-bold text-black">me</span> anything</h2>
                     <p class="mt-2 text-lg text-paper/75">Curious about my work, interests, or how I got started? Start with a question below.</p>
                     <p class="mt-2 text-sm text-paper/25">Still working on the ai chat feature.</p>
                 </div>
