@@ -190,121 +190,52 @@
                 </div>
                 {{-- This is another subsection --}}
                 <div class="py-4 flex flex-col gap-4">
-                    <div class="py-4 border-t-1 border-graphite flex flex-col gap-6 md:flex-row md:items-stretch">
-                        <div class="flex min-w-0 flex-1 flex-col justify-center">
-                            <h2 class="text-xl">website that helps you track your <span
-                                    class="inline-flex bg-white px-1 py-1/2 font-bold text-black">bad habits</span></h2>
-                            <p class="mt-2 text-lg text-paper/75">
-                                <strong class="font-semibold text-white">Veto Nusvaa</strong> is a simple habit tracking
-                                website designed to help you recognize, monitor, and stop unwanted routines.
-                            </p>
-                            <p class="mt-4 text-lg text-paper/75">
-                                It provides a clear overview of your progress and consistency, making it easier to build
-                                healthier habits one day at a time. The project was built as a practical full-stack web
-                                application from the interface through to data management.
-                            </p>
-                            <div class="flex flex-row gap-4">
-                                <a href="https://vetonusvaa.rf.gd/?i=1" target="_blank" rel="noopener noreferrer"
-                                    class="mt-4 text-blue-400 hover:underline hover:underline-offset-4">[
-                                    /live demo ]</a>
-                                <a href="https://github.com/NusvaraScript/veto-nusvaa" target="_blank" rel="noopener noreferrer"
-                                    class="mt-4 text-blue-400 hover:underline hover:underline-offset-4">[
-                                    /source ]</a>
-                            </div>
-                        </div>
-                        <div class="flex w-full items-center justify-center md:w-1/2 md:shrink-0">
-                            <img src="{{ asset('images/vetonusvaa.jpg') }}" alt="Veto Nusvaa habit tracker website preview"
-                                class="h-52 w-auto border border-graphite object-contain">
-                        </div>
-                    </div>
-                    <div class="py-4 border-t-1 border-graphite flex flex-col gap-6 md:flex-row md:items-stretch">
-                        <div class="flex w-full items-center justify-center md:w-1/2 md:shrink-0">
-                            <img src="{{ asset('images/vetonusvaa.jpg') }}" alt="Veto Nusvaa habit tracker website preview"
-                                class="h-52 w-auto border border-graphite object-contain">
-                        </div>
-                        <div class="flex min-w-0 flex-1 flex-col justify-center">
-                            <h2 class="text-xl">website that helps you track your <span
-                                    class="inline-flex bg-white px-1 py-1/2 font-bold text-black">bad habits</span></h2>
-                            <p class="mt-2 text-lg text-paper/75">
-                                <strong class="font-semibold text-white">Veto Nusvaa</strong> is a simple habit tracking
-                                website designed to help you recognize, monitor, and stop unwanted routines.
-                            </p>
-                            <p class="mt-4 text-lg text-paper/75">
-                                It provides a clear overview of your progress and consistency, making it easier to build
-                                healthier habits one day at a time. The project was built as a practical full-stack web
-                                application from the interface through to data management.
-                            </p>
-                            <div class="flex flex-row gap-4">
-                                <a href="https://vetonusvaa.rf.gd/?i=1" target="_blank" rel="noopener noreferrer"
-                                    class="mt-4 text-blue-400 hover:underline hover:underline-offset-4">[
-                                    /live demo ]</a>
-                                <a href="https://github.com/NusvaraScript/veto-nusvaa" target="_blank" rel="noopener noreferrer"
-                                    class="mt-4 text-blue-400 hover:underline hover:underline-offset-4">[
-                                    /source ]</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="py-4 border-t-1 border-graphite flex flex-col gap-6 md:flex-row md:items-stretch">
-                        <div class="flex min-w-0 flex-1 flex-col justify-center">
-                            <h2 class="text-xl">website that helps you track your <span
-                                    class="inline-flex bg-white px-1 py-1/2 font-bold text-black">bad habits</span></h2>
-                            <p class="mt-2 text-lg text-paper/75">
-                                <strong class="font-semibold text-white">Veto Nusvaa</strong> is a simple habit tracking
-                                website designed to help you recognize, monitor, and stop unwanted routines.
-                            </p>
-                            <p class="mt-4 text-lg text-paper/75">
-                                It provides a clear overview of your progress and consistency, making it easier to build
-                                healthier habits one day at a time. The project was built as a practical full-stack web
-                                application from the interface through to data management.
-                            </p>
-                            <div class="flex flex-row gap-4">
-                                <a href="https://vetonusvaa.rf.gd/?i=1" target="_blank" rel="noopener noreferrer"
-                                    class="mt-4 text-blue-400 hover:underline hover:underline-offset-4">[
-                                    /live demo ]</a>
-                                <a href="https://github.com/NusvaraScript/veto-nusvaa" target="_blank" rel="noopener noreferrer"
-                                    class="mt-4 text-blue-400 hover:underline hover:underline-offset-4">[
-                                    /source ]</a>
-                            </div>
-                        </div>
-                        <div class="flex w-full items-center justify-center md:w-1/2 md:shrink-0">
-                            <img src="{{ asset('images/vetonusvaa.jpg') }}" alt="Veto Nusvaa habit tracker website preview"
-                                class="h-52 w-auto border border-graphite object-contain">
-                        </div>
-                    </div>
+                    @foreach (range(1, 4) as $projectNumber)
+                        <article class="flex flex-col gap-5 border-t border-graphite py-5 md:flex-row md:items-center md:gap-8">
+                            @if ($loop->even)
+                                <div class="flex w-full items-center justify-center md:w-1/2 md:shrink-0">
+                                    <img src="{{ asset('images/vetonusvaa.jpg') }}"
+                                        alt="Veto Nusvaa habit tracker website preview"
+                                        class="h-auto w-full border border-graphite object-contain md:h-52 md:w-auto">
+                                </div>
+                            @endif
 
-                    <div class="py-4 border-t-1 border-graphite flex flex-col gap-6 md:flex-row md:items-stretch">
-                        <div class="flex w-full items-center justify-center md:w-1/2 md:shrink-0">
-                            <img src="{{ asset('images/vetonusvaa.jpg') }}" alt="Veto Nusvaa habit tracker website preview"
-                                class="h-52 w-auto border border-graphite object-contain">
-                        </div>
-                        <div class="flex min-w-0 flex-1 flex-col justify-center">
-                            <h2 class="text-xl">website that helps you track your <span
-                                    class="inline-flex bg-white px-1 py-1/2 font-bold text-black">bad habits</span></h2>
-                            <p class="mt-2 text-lg text-paper/75">
-                                <strong class="font-semibold text-white">Veto Nusvaa</strong> is a simple habit tracking
-                                website designed to help you recognize, monitor, and stop unwanted routines.
-                            </p>
-                            <p class="mt-4 text-lg text-paper/75">
-                                It provides a clear overview of your progress and consistency, making it easier to build
-                                healthier habits one day at a time. The project was built as a practical full-stack web
-                                application from the interface through to data management.
-                            </p>
-                            <div class="flex flex-row gap-4">
-                                <a href="https://vetonusvaa.rf.gd/?i=1" target="_blank" rel="noopener noreferrer"
-                                    class="mt-4 text-blue-400 hover:underline hover:underline-offset-4">[
-                                    /live demo ]</a>
-                                <a href="https://github.com/NusvaraScript/veto-nusvaa" target="_blank" rel="noopener noreferrer"
-                                    class="mt-4 text-blue-400 hover:underline hover:underline-offset-4">[
-                                    /source ]</a>
+                            <div class="flex min-w-0 flex-1 flex-col justify-center">
+                                <h2 class="text-xl sm:text-2xl">
+                                    website that helps you track your
+                                    <span class="inline-flex bg-white px-1 py-1/2 font-bold text-black">bad habits</span>
+                                </h2>
+                                <p class="mt-3 text-base leading-relaxed text-paper/75 sm:text-lg">
+                                    <strong class="font-semibold text-white">Veto Nusvaa</strong> is a simple habit-tracking
+                                    website that helps you recognize unwanted routines, monitor consistency, and build healthier habits.
+                                </p>
+                                <p class="mt-3 text-base leading-relaxed text-paper/75 sm:text-lg">
+                                    The project provides a clear view of your progress and was built as a practical full-stack
+                                    web application covering the interface and data management.
+                                </p>
+                                <div class="mt-4 flex flex-wrap gap-x-4 gap-y-2">
+                                    <a href="https://vetonusvaa.rf.gd/?i=1" target="_blank" rel="noopener noreferrer"
+                                        class="text-blue-400 hover:underline hover:underline-offset-4">[ /live demo ]</a>
+                                    <a href="https://github.com/NusvaraScript/veto-nusvaa" target="_blank" rel="noopener noreferrer"
+                                        class="text-blue-400 hover:underline hover:underline-offset-4">[ /source ]</a>
+                                </div>
                             </div>
-                        </div>
-                    </div>
 
-                    <div class="absolute inset-x-0 bottom-0 z-20 flex h-64 items-end justify-center bg-gradient-to-t from-black via-black/80 to-black/20 px-6 pb-10 text-center">
+                            @if ($loop->odd)
+                                <div class="flex w-full items-center justify-center md:w-1/2 md:shrink-0">
+                                    <img src="{{ asset('images/vetonusvaa.jpg') }}"
+                                        alt="Veto Nusvaa habit tracker website preview"
+                                        class="h-auto w-full border border-graphite object-contain md:h-52 md:w-auto">
+                                </div>
+                            @endif
+                        </article>
+                    @endforeach
+
+                    <div class="absolute inset-x-0 bottom-0 z-20 flex h-52 items-end justify-center bg-gradient-to-t from-black via-black/80 to-black/20 px-4 pb-8 text-center sm:h-64 sm:px-6 sm:pb-10">
                         <div>
                             <p class="text-base text-paper/90 sm:text-lg">check out more of my projects here</p>
                             <a href="{{ route('projects') }}"
-                                class="mt-2 inline-block text-blue-400 hover:underline hover:underline-offset-4">[ /projects ]</a>
+                                class="mt-2 inline-block text-base text-blue-400 hover:underline hover:underline-offset-4 sm:text-lg">[ /projects ]</a>
                         </div>
                     </div>
                 </div>
