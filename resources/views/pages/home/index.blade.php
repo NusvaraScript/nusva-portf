@@ -128,8 +128,8 @@
 
     <section class="container mx-auto px-6 py-12 sm:px-8 lg:px-10">
         <div class="mx-auto max-w-2xl text-center">
-            <h2 class="text-3xl sm:text-4xl">what i can do for <span
-                    class="inline-flex bg-white px-1 py-1/2 font-bold text-black">you</span></h2>
+            <h1>what i can do for <span
+                    class="inline-flex bg-white px-1 py-1/2 font-bold text-black">you</span></h1>
             <p class="mt-4 text-lg text-paper/75">I can help you build a website, web application, or machine learning
         </div>
 
@@ -180,10 +180,10 @@
         <div class="border-1 border-graphite relative overflow-hidden">
             {{-- This is another subsection --}}
             <div class="px-4 pt-8 sm:px-6 lg:px-8">
-                <div class="">
-                    <h2 class="text-3xl">my <span
+                <div>
+                    <h1>my <span
                             class="inline-flex bg-white px-1 py-1/2 font-bold text-black">projects</span>
-                    </h2>
+                    </h1>
                     <p class="mt-2 text-lg text-paper/75">Here are some of my recent projects i highlighted. Click on the
                         project name to
                         view the live demo or the source code.</p>
