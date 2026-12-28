@@ -86,7 +86,7 @@
                 <div class="mt-8 border-t border-graphite">
                     <div data-ask-nusvaa class="overflow-hidden bg-ink">
 
-                        <div class="flex h-80 flex-col">
+                        <div class="flex h-120 flex-col">
                             <div data-chat-messages class="flex-1 space-y-5 overflow-y-auto p-4 sm:p-6" aria-live="polite">
                                 <div class="flex items-start gap-3">
                                     <span class="mt-0.5 text-crimson">&gt;</span>
