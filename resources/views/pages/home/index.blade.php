@@ -128,8 +128,7 @@
 
     <section class="container mx-auto px-6 py-12 sm:px-8 lg:px-10">
         <div class="mx-auto max-w-2xl text-center">
-            <h1>what i can do for <span
-                    class="inline-flex bg-white px-1 py-1/2 font-bold text-black">you</span></h1>
+            <h1>what i can do for <span class="inline-flex bg-white px-1 py-1/2 font-bold text-black">you</span></h1>
             <p class="mt-4 text-lg text-paper/75">I can help you build a website, web application, or machine learning
         </div>
 
@@ -181,62 +180,111 @@
             {{-- This is another subsection --}}
             <div class="px-4 pt-8 sm:px-6 lg:px-8">
                 <div>
-                    <h1>my <span
-                            class="inline-flex bg-white px-1 py-1/2 font-bold text-black">projects</span>
+                    <h1>my <span class="inline-flex bg-white px-1 py-1/2 font-bold text-black">projects</span>
                     </h1>
                     <p class="mt-2 text-lg text-paper/75">Here are some of my recent projects i highlighted. Click on the
                         project name to
                         view the live demo or the source code.</p>
-                    <p class="mt-2 text-sm text-paper/25">Still havent fill the other 3 one yet.</p>
                 </div>
                 {{-- This is another subsection --}}
                 <div class="py-4 flex flex-col gap-4">
-                    @foreach (range(1, 4) as $projectNumber)
-                        <article class="flex flex-col gap-5 border-t border-graphite py-5 md:flex-row md:items-center md:gap-8">
-                            @if ($loop->even)
-                                <div class="flex w-full items-center justify-center md:w-1/2 md:shrink-0">
-                                    <img src="{{ asset('images/vetonusvaa.jpg') }}"
-                                        alt="Veto Nusvaa habit tracker website preview"
-                                        class="h-auto w-full border border-graphite object-contain md:h-52 md:w-auto">
-                                </div>
-                            @endif
+                    <article class="flex flex-col gap-5 border-t border-graphite py-5 md:flex-row md:items-center md:gap-8">
+                        <div class="flex w-full items-center justify-center md:w-1/2 md:shrink-0">
+                            <img src="{{ asset('images/vetonusvaa.jpg') }}" alt="Veto Nusvaa habit tracker website preview"
+                                class="h-auto w-full border border-graphite object-contain md:h-52 md:w-auto">
+                        </div>
 
-                            <div class="flex min-w-0 flex-1 flex-col justify-center">
-                                <h2 class="text-xl sm:text-2xl">
-                                    website that helps you track your
-                                    <span class="inline-flex bg-white px-1 py-1/2 font-bold text-black">bad habits</span>
-                                </h2>
-                                <p class="mt-3 text-base leading-relaxed text-paper/75 sm:text-lg">
-                                    <strong class="font-semibold text-white">Veto Nusvaa</strong> is a simple habit-tracking
-                                    website that helps you recognize unwanted routines, monitor consistency, and build healthier habits.
-                                </p>
-                                <p class="mt-3 text-base leading-relaxed text-paper/75 sm:text-lg">
-                                    The project provides a clear view of your progress and was built as a practical full-stack
-                                    web application covering the interface and data management.
-                                </p>
-                                <div class="mt-4 flex flex-wrap gap-x-4 gap-y-2">
-                                    <a href="https://vetonusvaa.rf.gd/?i=1" target="_blank" rel="noopener noreferrer"
-                                        class="text-blue-400 hover:underline hover:underline-offset-4">[ /live demo ]</a>
-                                    <a href="https://github.com/NusvaraScript/veto-nusvaa" target="_blank" rel="noopener noreferrer"
-                                        class="text-blue-400 hover:underline hover:underline-offset-4">[ /source ]</a>
-                                </div>
+                        <div class="flex min-w-0 flex-1 flex-col justify-center">
+                            <h2 class="text-xl sm:text-2xl">
+                                website that helps you track your
+                                <span class="inline-flex bg-white px-1 py-1/2 font-bold text-black">bad habits</span>
+                            </h2>
+                            <p class="mt-3 text-base leading-relaxed text-paper/75 sm:text-lg">
+                                <strong class="font-semibold text-white">Veto Nusvaa</strong> is a simple habit-tracking
+                                website that helps you recognize unwanted routines, monitor consistency, and build healthier
+                                habits.
+                            </p>
+                            <p class="mt-3 text-base leading-relaxed text-paper/75 sm:text-lg">
+                                The project provides a clear view of your progress and was built as a practical full-stack
+                                web application covering the interface and data management.
+                            </p>
+                            <div class="mt-4 flex flex-wrap gap-x-4 gap-y-2">
+                                <a href="https://vetonusvaa.rf.gd/?i=1" target="_blank" rel="noopener noreferrer"
+                                    class="text-blue-400 hover:underline hover:underline-offset-4">[ /live demo ]</a>
+                                <a href="https://github.com/NusvaraScript/veto-nusvaa" target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="text-blue-400 hover:underline hover:underline-offset-4">[ /source ]</a>
                             </div>
+                        </div>
+                    </article>
 
-                            @if ($loop->odd)
-                                <div class="flex w-full items-center justify-center md:w-1/2 md:shrink-0">
-                                    <img src="{{ asset('images/vetonusvaa.jpg') }}"
-                                        alt="Veto Nusvaa habit tracker website preview"
-                                        class="h-auto w-full border border-graphite object-contain md:h-52 md:w-auto">
-                                </div>
-                            @endif
-                        </article>
-                    @endforeach
+                    <article class="flex flex-col gap-5 border-t border-graphite py-5 md:flex-row md:items-center md:gap-8">
+                        <div class="flex min-w-0 flex-1 flex-col justify-center">
+                            <h2 class="text-xl sm:text-2xl">
+                                SMKN 9 Malang Student
+                                <span class="inline-flex bg-white px-1 py-1/2 font-bold text-black">Counseling
+                                    Services</span>
+                            </h2>
+                            <p class="mt-3 text-base leading-relaxed text-paper/75 sm:text-lg">
+                                I served as the <strong class="font-semibold text-white">Lead Developer</strong>
+                                for the SMKN 9 Malang Guidance and Counseling Website, collaborating within a 4-person
+                                engineering team divided equally into two frontend and two backend developers (with me
+                                taking part on the backend). This project was built to bridge the <strong
+                                    class="font-semibold text-white">communication</strong> gap between
+                                students and school counselors, transforming manual consultation procedures into an
+                                intuitive, confidential online experience.
+                            </p>
 
-                    <div class="absolute inset-x-0 bottom-0 z-20 flex h-52 items-end justify-center bg-gradient-to-t from-black via-black/80 to-black/20 px-4 pb-8 text-center sm:h-64 sm:px-6 sm:pb-10">
+                            <div class="mt-4 flex flex-wrap gap-x-4 gap-y-2">
+                                <a href="https://github.com/NusvaraScript/veto-nusvaa" target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="text-blue-400 hover:underline hover:underline-offset-4">[ /source ]</a>
+                            </div>
+                        </div>
+
+                        <div class="flex w-full items-center justify-center md:w-1/2 md:shrink-0">
+                            <img src="{{ asset('images/bk.jpg') }}" alt="Veto Nusvaa habit tracker website preview"
+                                class="h-auto w-full border border-graphite object-contain md:h-52 md:w-auto">
+                        </div>
+                    </article>
+
+
+                    <article class="flex flex-col gap-5 border-t border-graphite py-5 md:flex-row md:items-center md:gap-8">
+                        <div class="flex w-full items-center justify-center md:w-1/2 md:shrink-0">
+                            <img src="{{ asset('images/porto.jpg') }}" alt="Veto Nusvaa habit tracker website preview"
+                                class="h-auto w-full border border-graphite object-contain md:h-52 md:w-auto">
+                        </div>
+
+                        <div class="flex min-w-0 flex-1 flex-col justify-center">
+                            <h2 class="text-xl sm:text-2xl">
+                                My Personal
+                                <span class="inline-flex bg-white px-1 py-1/2 font-bold text-black">Portfolio</span> website
+                            </h2>
+                            <p class="mt-3 text-base leading-relaxed text-paper/75 sm:text-lg">
+                                My Personal <strong class="font-semibold text-white">Portfolio</strong> Website
+                                is more than just a digital resume. it is my personal corner on the internet built to
+                                showcase my projects, skills, and journey as a developer. Designed to reflect my personality
+                                and approach to problem-solving, this site serves as a central hub where recruiters,
+                                collaborators, and fellow tech enthusiasts can explore my work and get to know the person
+                                behind the code.
+                            </p>
+                            <div class="mt-4 flex flex-wrap gap-x-4 gap-y-2">
+                                <a href="https://vetonusvaa.rf.gd/?i=1" target="_blank" rel="noopener noreferrer"
+                                    class="text-blue-400 hover:underline hover:underline-offset-4">[ /live demo ]</a>
+                                <a href="https://github.com/NusvaraScript/veto-nusvaa" target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="text-blue-400 hover:underline hover:underline-offset-4">[ /source ]</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <div
+                        class="absolute inset-x-0 bottom-0 z-20 flex h-52 items-end justify-center bg-gradient-to-t from-black via-black/80 to-black/0 px-4 pb-8 text-center sm:h-64 sm:px-6 sm:pb-10">
                         <div>
                             <p class="text-base text-paper/90 sm:text-lg">check out more of my projects here</p>
                             <a href="{{ route('projects') }}"
-                                class="mt-2 inline-block text-base text-blue-400 hover:underline hover:underline-offset-4 sm:text-lg">[ /projects ]</a>
+                                class="mt-2 inline-block text-base text-blue-400 hover:underline hover:underline-offset-4 sm:text-lg">[
+                                /projects ]</a>
                         </div>
                     </div>
                 </div>

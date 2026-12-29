@@ -40,7 +40,7 @@
                 </div>
             </div>
             {{-- Bottom --}}
-            <div class="mt-8 border-t border-gray-600 py-6 text-center md:col-span-2">
+            <div class="mt-4 pt-4 border-t border-gray-600 text-center md:col-span-2">
                 <p class="text-gray-400">
                     &copy; {{ date('Y') }} Nusvaa. All rights reserved.
                 </p>
