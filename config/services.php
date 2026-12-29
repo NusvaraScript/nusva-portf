@@ -35,4 +35,8 @@ return [
         ],
     ],
 
+    'hackatime' => [
+        'username' => env('HACKATIME_USERNAME'),
+    ],
+
 ];

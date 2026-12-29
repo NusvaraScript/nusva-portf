@@ -44,7 +44,10 @@
                             enjoy
                             playing chess, taking photos, and occasionally sketching.
                         </p>
-                        <a href="{{ route('about') }}" class="mt-4 text-blue-400 hover:underline hover:underline-offset-4">[
+                        <p class="mt-4 text-lg text-paper/75">
+                            You can check more about me here!
+                        </p>
+                        <a href="{{ route('about') }}" class="text-blue-400 hover:underline hover:underline-offset-4">[
                             /about ]</a>
                     </div>
                 </div>
