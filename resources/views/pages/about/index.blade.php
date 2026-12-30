@@ -168,13 +168,13 @@
 
                     @foreach ($techStack as $technology)
                         <a href="{{ $technology['url'] }}" rel="noopener noreferrer" target="_blank"
-                            class="group min-h-22 border-1 border-graphite px-4 py-5 hover:bg-ink">
+                            class="group border-1 border-graphite px-4 py-5 hover:bg-ink">
                             <div class="flex flex-row items-center w-full justify-between">
-                                <div class="flex flex-row items-center gap-2">
+                                <div class="flex flex-row items-center gap-4">
                                     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/{{ $technology['icon'] }}"
                                         alt="{{ $technology['name'] }} logo"
-                                        class="h-10 w-10 object-contain grayscale transition duration-300 group-hover:grayscale-0">
-                                    <h3 class="font-semibold text-paper">{{ $technology['name'] }}</h3>
+                                        class="h-6 w-6 object-contain grayscale transition duration-300 group-hover:grayscale-0">
+                                    <h4 class="font-semibold text-paper">{{ $technology['name'] }}</h4>
                                 </div>
                                 <p class="text-paper/75 justify-end font-bold">→</p>
                             </div>
