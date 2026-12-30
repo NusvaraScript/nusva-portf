@@ -239,16 +239,6 @@
                 child trying new things for the first time. For the source code, you can visit my GitHub account! It is
                 open source.
             </p>
-            <p class="mt-6 text-paper/75">
-                In <span class="font-bold text-paper">recognition</span> of the inspiration that helped me build this
-                website, here are the sites that inspired me!
-            </p>
-            <div class="mt-4 flex flex-wrap gap-x-4 gap-y-2">
-                <a href="https://hexaa.sh/" target="_blank" rel="noopener noreferrer"
-                    class="text-blue-400 hover:underline hover:underline-offset-4">[ /hexaa.sh ]</a>
-                <a href="https://nusvaa.rf.gd/" target="_blank" rel="noopener noreferrer"
-                    class="text-blue-400 hover:underline hover:underline-offset-4">[ /nusvaa.rf.gd ]</a>
-            </div>
         </div>
     </section>
 @endsection
