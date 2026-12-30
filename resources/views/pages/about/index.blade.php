@@ -87,8 +87,8 @@
             </div>
             <div class="border-1 border-graphite">
                 <div class="px-4 py-6 sm:px-6 lg:px-8">
-                    <h2 class="text-2xl font-semibold">my <span class="inline-flex bg-white px-1 py-1/2 font-bold text-black">tech</span> stack</h2>
-                    <p class="mt-2 text-lg text-paper/75">i build things for the web. i like to think of myself as a
+                    <h2 class="text-2xl font-semibold text-center">my <span class="inline-flex bg-white px-1 py-1/2 font-bold text-black">tech</span> stack</h2>
+                    <p class="mt-2 text-lg text-paper/75 text-center">i build things for the web. i like to think of myself as a
                         full-stack developer, but i mostly work on the front-end. i have experience with a variety of
                         technologies, but my main focus is on javascript and php.</p>
                 </div>
@@ -97,8 +97,24 @@
     </section>
 
     <section class="container mx-auto py-8 px-6 sm:px-8 lg:px-10">
-        <h1 class="text-center"><span class="inline-flex bg-white px-1 py-1/2 font-bold text-black">Competition</span> I
+        <h1 class="text-center mb-4"><span class="inline-flex bg-white px-1 py-1/2 font-bold text-black">Competition</span> I
             attended so far</h1>
+        <ul class="relative mb-4 ml-8 border-l-2">
+            <li class="mx-10 py-4 border-b border-dashed border-graphite">
+                <div class="absolute">
+
+                </div>
+                <div class="flex flex-1 flex-col gap-1 justify-center">
+                    <p class="text-paper/75">February 3, 2026</p>
+                    <h3>LKS Dikmen Tingkat Kota Malang</h3>
+                    <p class="text-paper/75">Malang, Indonesia</p>
+                    <p class="text-paper/75 w-1/2">Participated in the competition, representing SMKN 9 Malang in the Data Science field.</p>
+                </div>
+                <div>
+
+                </div>
+            </li>
+        </ul>
     </section>
 
     <section class="container mx-auto py-8 pb-11 px-6 sm:px-8 lg:px-10">
